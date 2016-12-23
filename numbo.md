@@ -36,8 +36,8 @@ So it's both "random" and "targeted" and it's glorious.
 
 Here is a visualization of one run of the program solving the very simple problem of "10:2,3,5"
 
-![cytoplasm action](https://slack-files.com/T2FHVBD52-F3HGBGSU8-3dedefe829)
+![cytoplasm action](https://files.slack.com/files-pri/T2FHVBD52-F3HGBGSU8/cytoplasm.gif?pub_secret=3dedefe829)
 
 And here is a visualization of the [PNet](PNET) activation at the same time. Note that this is not the entire PNet, but only those portions that activate. 
 
-![pnet activation](https://slack-files.com/T2FHVBD52-F3HGBGSU8-3dedefe829)
+![pnet activation](https://files.slack.com/files-pri/T2FHVBD52-F3J9ZA6TE/network.gif?pub_secret=aeb647d597)
