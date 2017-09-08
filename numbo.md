@@ -40,4 +40,4 @@ Here is a visualization of one run of the program solving the very simple proble
 
 And here is a visualization of the [PNet](PNET) activation at the same time. Note that this is not the entire PNet, but only those portions that activate. 
 
-![pnet activation](https://files.slack.com/files-pri/T2FHVBD52-F3J9ZA6TE/network.gif)
+![pnet activation](https://github.com/jdewald/farg/raw/master/numbo_pnet.gif)
